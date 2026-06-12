@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Brave Enterprises</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      font-family: 'Poppins', sans-serif;
+      background: #230738;
+    }
+
+    .page{
+      display:none;
+      animation: fade 0.4s ease;
+    }
+
+    .page.active{
+      display:block;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(10px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0px);
+      }
+    }
+
+    .hero-bg{
+      background:
+      linear-gradient(rgba(39, 7, 63, 0.75), rgba(39, 6, 65, 0.75)),
+      url('https://images.pexels.com/photos/2760241/pexels-photo-2760241.jpeg?auto=compress&cs=tinysrgb&w=1600');
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      transition:0.3s;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full bg-white shadow-lg z-50">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- LOGO -->
+    <div class="flex items-center gap-3 cursor-pointer" onclick="navigate('home')">
+
+      <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/1.jpg.jpeg"
+        class="w-14 h-14 rounded-full border-2 border-purple-700 object-cover"
+      >
+
+      <h1 class="text-3xl font-bold text-purple-900">
+        Zero Leaks Maximum Power
+      </h1>
+
+    </div>
+
+    <!-- MENU -->
+    <div class="hidden md:flex gap-8 text-purple-900 font-bold">
+
+      <button onclick="navigate('home')" class="hover:text-purple-900">
+        Home
+      </button>
+
+      <button onclick="navigate('about')" class="hover:text-purple-900">
+        About
+      </button>
+
+      <button onclick="navigate('services')" class="hover:text-purple-900">
+        Services
+      </button>
+
+      <button onclick="navigate('products')" class="hover:text-purple-900">
+        Products
+      </button>
+
+      <button onclick="navigate('careers')" class="hover:text-purple-900">
+        Careers
+      </button>
+
+      <button onclick="navigate('contact')" class="hover:text-purple-900">
+        Contact
+      </button>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active">
+
+<!-- FIRST SECTION (Top): Full Screen Image Hero -->
+    <section class="hero-bg h-screen w-full flex flex-col justify-center items-center text-center px-6 relative">
+        <h2 class="text-5xl md:text-7xl font-bold mb-6 text-white drop-shadow-md">
+                The Brave Enterprises
+        </h2>
+        <h2 class="text-2xl md:text-4xl font-semibold text-white mb-6">
+                Plumbing Solutions
+        </h2>
+        <p class="text-lg md:text-xl text-white leading-relaxed mb-4">
+                Trusted supplier of premium pipes, fittings, water motors, and plumbing products.
+            </p>
+
+          <button onclick="navigate('contact')" class="bg-white text-purple-900 px-8 py-4 rounded-full font-semibold hover:bg-purple-100 transition shadow-lg">
+            Contact Us
+        </button>
+    </section>
+
+    <!-- SECOND SECTION (Bottom): White Page Content appears on Scroll -->
+<section class="w-full bg-[#f4f4f0] py-24 px-8 md:px-16 flex justify-center items-center">
+    <div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <!-- Left 50%: Text Content -->
+        <div class="text-left flex flex-col justify-center">
+            <h2 class="text-4xl md:text-6xl font-bold text-purple-900 mb-2">Our Offerings</h2>
+            <h3 class="text-2xl font-semibold text-purple-700 mb-6 items-center">Trusted Plumbing Services</h3>
+            
+            <p class="text-lg md:text-xl text-black leading-relaxed mb-4">
+                We provide reliable plumbing installation and repair services to keep your water systems working smoothly. Our team carefully plans and completes every job with attention to detail, helping to avoid future plumbing problems.
+            </p>
+            
+            <p class="text-lg md:text-xl text-black leading-relaxed mb-6">
+                Whether its a new installation or fixing an issue, we make sure the work is done properly the first time. Our goal is to give you a strong, safe, and long-lasting plumbing system while reducing the chances of unexpected repairs and extra costs.
+            </p>
+            
+            <p class="text-base text-gray-500 mt-4">
+                © 2026 The Brave Enterprises. All Rights Reserved.
+            </p>
+        </div>
+
+        <!-- Right 50%: Image Content -->
+        <div class="w-full flex justify-center items-center">
+            <img src="https://raw.githubusercontent.com/shalu598784/image-/main/3.jpg.jpeg">
+        </div>
+
+    </div>
+ </section>
+
+
+</div>
+<!-- ABOUT PAGE -->
+   <div id="page-about" class="page ">
+    
+    <!-- FIRST SECTION (Top): Full Screen Image Hero (Matches Home Page) -->
+    <section class="hero-bg h-screen w-full flex flex-col justify-center items-center text-center px-6 relative">
+        <h2 class="text-5xl md:text-7xl font-bold mb-6 text-white drop-shadow-md">
+            Our Journey
+        </h2>
+        <h2 class="text-2xl md:text-4xl font-semibold text-white mb-6">
+            4+ Years of Excellence
+        </h2>
+        <p class="text-lg md:text-xl text-white leading-relaxed mb-4 max-w-xl mx-auto">
+            Transforming the plumbing sector into a complete end-to-end professional service across South India.
+        </p>
+
+        <button onclick="navigate('contact')" class="bg-white text-purple-900 px-8 py-4 rounded-full font-semibold hover:bg-purple-100 transition shadow-lg">
+            Work With Us
+        </button>
+    </section>
+
+  <section class="py-24 px-8 md:px-16 bg-[#f4f4f0]">
+    <div class="max-w-7xl mx-auto flex flex-col gap-24">
+      
+      <!-- FIRST SPLIT: 4+ Years Experience -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Image -->
+         <div class="w-full flex justify-center items-center ">
+         <img src="https://raw.githubusercontent.com/shalu598784/image-/main/4.jpg.jpeg">
+        </div>
+        <!-- Right: Text -->
+        <div class="text-left flex flex-col justify-center">
+          <h2 class="text-4xl md:text-5xl font-bold text-purple-900 mb-6">
+            4+ YEARS OF PLUMBING EXPERIENCE
+          </h2>
+          <p class="text-lg md:text-xl text-black leading-relaxed">
+            Since 2022, Brave Enterprises has been providing reliable and on-time plumbing services, earning the trust of individuals, SMEs, and large organizations We are among the companies striving to transform the traditionally unorganized plumbing sector into a complete end-to-end professional service. Brave Enterprises offers plumbing solutions not only for hospitals and educational institutions but also for large-scale buildings and commercial complexes. Our services cover residential projects, hotels, and various industrial projects.We are committed to quality, punctuality, and customer satisfaction.
+          </p>
+        </div>
+      </div>
+
+      <!-- SECOND SPLIT: Reliable & Responsive Services -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Text -->
+        <div class="text-left flex flex-col justify-center order-2 lg:order-1">
+          <h2 class="text-4xl md:text-5xl font-bold text-purple-900 mb-6">
+            RELIABLE AND RESPONSIVE PLUMBING SERVICES  
+          </h2>
+          <p class="text-lg md:text-xl text-black leading-relaxed">
+            Brave Enterprises provides reliable and responsive plumbing services, delivered by engineers and technicians with strong domain knowledge and experience.we believe that our professionalism and innovative approach have driven our growth. What started as a small team of 2 engineers and 5 workers has, over the past 4+ years, grown into a company with 5 engineers and 15 skilled workers. Brave Enterprises is committed to quality, punctuality, and customer satisfaction.Today, Brave Enterprises is one of the most sought-after professional plumbing service providers in the construction sector across Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, and Telangana. Our clientele includes high-profile individuals as well as reputed organizations.
+          </p>
+        </div>
+        <!-- Right: Image -->
+        <div class="w-full flex justify-center items-center order-1 lg:order-2">
+          <img src="https://raw.githubusercontent.com/shalu598784/image-/main/5.jpg.jpeg">
+        </div>
+      </div>
+<!-- THIRD SPLIT: Mission & Vision -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <!-- Left: Mission -->
+        <div class="text-left flex flex-col justify-center">
+          <h2 class="text-4xl md:text-5xl font-bold text-purple-900 mb-6">
+            OUR MISSION
+          </h2>
+          <p class="text-lg md:text-xl text-black leading-relaxed mb-4">
+            🔹 To provide high-quality Pipes, Fittings, Motors, and Plumbing Solutions with trusted service.
+          </p>
+          <p class="text-lg md:text-xl text-black leading-relaxed">
+            🔹 To build long-term customer relationships through quality, honesty, and timely support.
+          </p>
+        </div>
+        <!-- Right: Vision -->
+        <div class="text-left flex flex-col justify-center">
+          <h2 class="text-4xl md:text-5xl font-bold text-purple-900 mb-6">
+            OUR VISION
+          </h2>
+          <p class="text-lg md:text-xl text-black leading-relaxed mb-4">
+            🔹 To become a leading and trusted name in the Plumbing & Hardware industry.
+          </p>
+          <p class="text-lg md:text-xl text-black leading-relaxed">
+            🔹 To be the first choice of customers through innovation, reliability, and excellent service.
+          </p>
+        </div>
+      </div>
+
+      <!-- FOURTH SPLIT: About the Founder -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Founder Image -->
+        <div class="w-full flex justify-center items-center">
+          <img src="https://raw.githubusercontent.com/shalu598784/image-/main/6.jpg.jpeg">
+        </div>
+        <!-- Right: Founder Details -->
+        <div class="text-left flex flex-col justify-center">
+          <h2 class="text-4xl md:text-5xl font-bold text-purple-900 mb-6">
+            ABOUT THE FOUNDER
+          </h2>
+          <p class="text-lg md:text-xl text-black leading-relaxed mb-6">
+            With a passion for entrepreneurship and a vision to provide multiple plumbing services for the construction industry under one professional name, Mr. S. Kesavan founded the Chennai Plumbing Company in 2022. He also serves as the Managing Director of the company.
+          </p>
+          <h2 class="text-3xl font-bold text-purple-900 mb-2">
+            Mr.S.Kesavan
+          </h2>
+          <p class="text-xl font-semibold text-purple-700">
+            Managing Director
+          </p>
+          
+          <p class="text-base text-gray-500 mt-12">
+            © 2026 The Brave Enterprises. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- SERVICES PAGE -->
+<div id="page-services" class="page">
+<section class="hero-bg h-screen w-full flex flex-col justify-center items-center text-center px-6 relative">
+        <h2 class="text-5xl md:text-7xl font-bold mb-4 text-white drop-shadow-md">
+            SERVICES
+        </h2>
+        <h2 class="text=2*l md:text-xl text-white leading-relaxed mb-6">
+          Zero Leaks Maxium Power
+        </h2>
+            </p>   
+    </section>
+  <section class="py-28 px-6 bg-purple-50">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-4xl font-bold text-center text-purple-900 mb-6">
+      Our Services
+    </h2>
+    <!-- TOP CONTENT -->
+    <div class="bg-white rounded-3xl shadow-xl p-10 mb-14">
+      <h3 class="text-3xl font-bold text-purple-900 mb-6">
+        Welcome to Brave Enterprises
+      </h3>
+      <p class="text-gray-700 text-lg leading-8 mb-6">
+        At Brave Enterprises, we provide professional and reliable plumbing and electrical solutions for residential, hospital, and commercial projects. With experienced experts, advanced working methods, and strong integrity, we deliver high-quality services that ensure safety, durability, and customer satisfaction. Our team follows a smart bottom-up approach in every plumbing system, focusing on every small detail to create efficient and long-lasting results.
+      </p>
+      <p class="text-gray-700 text-lg leading-8">
+        We have successfully completed a wide range of projects and continue to grow with the trust of our customers. From plumbing installations and maintenance to electrical works and repair services, we offer complete solutions under one roof. Using modern technology and industry-standard practices, Brave Enterprises is committed to delivering excellence in every project we handle.
+      </p>
+    </div>
+    <!-- SERVICES GRID -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- CARD 1 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Plumbing System Installation
+        </h3>
+        <p class="text-gray-600 leading-7">
+          We provide complete plumbing system installation services for homes, hospitals, and commercial buildings. Our team ensures proper pipe fitting, water flow management, and long-lasting plumbing solutions using modern methods and quality materials.
+        <!-- Plumbing System Installation -->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/7.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+        </p>
+      </div>
+      <!-- CARD 2 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card"> 
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Plumbing Maintenance & Repair
+        </h3>
+        <p class="text-gray-600 leading-7">
+          We offer quick and reliable plumbing maintenance and repair services for leakage, pipe damage, blockage, and other plumbing issues. Our experts identify problems easily and provide effective solutions to keep the system working smoothly.
+        </p>
+        <!--plumbing Maintenance & repair-->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/b.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+      <!-- CARD 3 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Electrical Installation & Services
+        </h3>
+        <p class="text-gray-600 leading-7">
+          Our electrical services include wiring, fitting, installation, maintenance, and repair works for residential and commercial spaces. We focus on safety, quality, and efficient electrical solutions for every project.
+        </p>
+        <!--electrical installation & services-->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/9.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+      <!-- CARD 4 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Residential Projects
+        </h3>
+        <p class="text-gray-600 leading-7">
+          We provide trusted plumbing and electrical services for houses, apartments, and residential buildings. Our goal is to deliver comfortable, safe, and reliable solutions that meet the daily needs of families.
+        </p>
+        <!--residential projects-->
+       <img
+       src="https://raw.githubusercontent.com/shalu598784/image-/main/10.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+      <!-- CARD 5 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Hospital Plumbing & Electrical Solutions
+        </h3>
+        <p class="text-gray-600 leading-7">
+          We deliver specialized plumbing and electrical solutions for hospitals and healthcare facilities. Our services are designed to support hygiene, safety, and uninterrupted system performance in critical environments.
+        </p>
+        <!--hospital plubing & electrical solutions-->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/11.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+      <!-- CARD 6 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Commercial Building Services
+        </h3>
+        <p class="text-gray-600 leading-7">
+          We provide professional plumbing and electrical support for offices, shops, industries, and commercial buildings. Our team handles projects efficiently with proper planning and quality workmanship. Zero Leaks Maximum Power.
+        </p>
+        <!--commercial building services-->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/13.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+      <!-- CARD 7 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Maintenance Support
+        </h3>
+        <p class="text-gray-600 leading-7">
+          Our maintenance support services help customers keep their plumbing and electrical systems in perfect condition. Regular checking and timely service help avoid unexpected breakdowns and costly repairs.
+        </p>
+        <!-- maintenance support-->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/14.jpg.jpeg"
+        class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+      <!-- CARD 8 -->
+      <div class="bg-white p-8 rounded-3xl shadow-xl card">
+        <h3 class="text-2xl font-semibold text-purple-900 mb-4">
+          Modern & Reliable Plumbing Solutions
+        </h3>
+        <p class="text-gray-600 leading-7">
+          We use advanced tools, modern techniques, and smart working methods to deliver durable and reliable plumbing solutions. Customer satisfaction, quality, and long-term performance are always our top priorities.
+        </p>
+        <!--modern & reliable plumbing solutions-->
+        <img
+        src="https://raw.githubusercontent.com/shalu598784/image-/main/15.jpg.jpeg"
+         class="w-full h-64 object-cover rounded-3xl shadow-xl">
+      </div>
+Why Choose Us?
+•Experienced & Skilled Professionals
+•Quality Workmanship
+•Timely Project Completion
+•Customer Satisfaction is Our Priority
+•Trusted & Reliable Service
+•Safe and Modern Working Methods
+    </div>
+  </div>
+</section>
+</div>
+         
+<!-- PRODUCTS PAGE -->
+<div id="page-products" class="page">
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+
+    <div class="nav-container">
+
+      <div class="logo">
+        The Brave Enterprises
+      </div>
+
+      <ul class="nav-links">
+
+  <li>
+  <a href="#" onclick="navigate('home')">
+    Home
+  </a>
+</li>
+
+  <li><a href="#" onclick="navigate('about')">About</a></li>
+
+<li><a href="#" onclick="navigate('services')">Services</a></li>
+
+<li><a href="#" onclick="navigate('products')">Products</a></li>
+
+<li><a href="#" onclick="navigate('careers')">Careers</a></li>
+
+<li><a href="#" onclick="navigate('contact')">Contact</a></li>
+</ul>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+
+    <div class="hero-overlay">
+
+      <h1 class="company-name">
+        The Brave Enterprises
+      </h1>
+
+      <p class="hero-text">
+        Premium Pipes • Fittings • Valves • Plumbing Solutions
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="products-section" id="products">
+
+    <div class="container">
+
+      <h2 class="section-title">
+         Products
+      </h2>
+
+      <!-- BRAND FILTER -->
+      <div class="brand-filter">
+
+        <button class="brand-btn active-brand"
+                onclick="filterProducts('all', this)">
+          All
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('ashirvad', this)">
+          Ashirvad
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('finolex', this)">
+          Finolex
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('supreme', this)">
+          Supreme
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('truflo', this)">
+          Truflo
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('astral', this)">
+          Astral
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('lehry', this)">
+          Lehry Valves
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('leader', this)">
+          Leader
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('nvr', this)">
+          NVR Valves
+        </button>
+
+        <button class="brand-btn"
+                onclick="filterProducts('sant', this)">
+          Sant Valves
+        </button>
+
+      </div>
+
+      <!-- PRODUCTS GRID -->
+      <div class="products-grid">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card product-item ashirvad">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/16.jpg.jpeg"
+            alt="Ashirvad">
+
+          <div class="product-content">
+
+            <h3>Ashirvad</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Ashirvad')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card product-item finolex">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/17.jpg.jpeg"
+            alt="Finolex">
+
+          <div class="product-content">
+
+            <h3>Finolex</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Finolex')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card product-item supreme">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/18.jpg.jpeg"
+            alt="Supreme">
+
+          <div class="product-content">
+
+            <h3>Supreme</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Supreme')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card product-item truflo">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/19.jpg.jpeg"
+            alt="Truflo">
+
+          <div class="product-content">
+
+            <h3>Truflo</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Truflo')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 5 -->
+        <div class="product-card product-item astral">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/20.jpg.jpeg"
+            alt="Astral">
+
+          <div class="product-content">
+
+            <h3>Astral</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Astral')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 6 -->
+        <div class="product-card product-item lehry">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/21.jpg.jpeg"
+            alt="Lehry">
+
+          <div class="product-content">
+
+            <h3>Lehry</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Lehry')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 7 -->
+        <div class="product-card product-item leader">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/24.jpg.jpeg"
+            alt="Leader">
+
+          <div class="product-content">
+
+            <h3>Leader</h3>
+
+            <p class="brand-name">
+              All types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Leader')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 8 -->
+        <div class="product-card product-item nvr">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/23.jpg.jpeg"
+            alt="NVR">
+
+          <div class="product-content">
+
+            <h3>NVR</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('NVR')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 9 -->
+        <div class="product-card product-item sant">
+
+          <img
+            src="https://raw.githubusercontent.com/shalu598784/image-/main/c.jpg.jpeg"
+            alt="Sant">
+
+          <div class="product-content">
+
+            <h3>Sant</h3>
+
+            <p class="brand-name">
+              All Types
+            </p>
+
+            <button
+              class="enquiry-btn"
+              onclick="sendWhatsApp('Sant')">
+
+              Enquiry Now
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+
+<style>
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#ffffff;
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+  background:#320652;
+  position:sticky;
+  top:0;
+  z-index:999;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container{
+  max-width:1300px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:white;
+  font-size:24px;
+  font-weight:bold;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:25px;
+  margin:0;
+  padding:0;
+}
+
+.nav-links li a{
+  color:white;
+  text-decoration:none;
+  font-size:17px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.nav-links li a:hover{
+  color:#f3e8ff;
+}
+
+/* HERO */
+
+.hero-section{
+  height:420px;
+  background:
+  linear-gradient(rgba(54, 5, 80, 0.7),
+  rgba(51, 3, 77, 0.7)),
+  url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1400&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero-overlay{
+  padding:20px;
+}
+
+.company-name{
+  color:white;
+  font-size:65px;
+  font-weight:bold;
+  margin-bottom:20px;
+}
+
+.hero-text{
+  color:#f3e8ff;
+  font-size:24px;
+}
+
+/* PRODUCTS */
+
+.products-section{
+  padding:80px 20px;
+}
+
+.container{
+  max-width:1300px;
+  margin:auto;
+}
+
+.section-title{
+  text-align:center;
+  font-size:48px;
+  color:#23043a;
+  margin-bottom:50px;
+  font-weight:bold;
+}
+
+/* FILTER */
+
+.brand-filter{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+  margin-bottom:60px;
+}
+
+.brand-btn{
+  border:none;
+  background:#f3e8ff;
+  color:#23043a;
+  padding:12px 25px;
+  border-radius:30px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.brand-btn:hover{
+  background:#230638;
+  color:white;
+}
+
+.active-brand{
+  background:#23043a;
+  color:white;
+}
+
+/* GRID */
+
+.products-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+/* CARD */
+
+.product-card{
+  background:#faf7ff;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.product-card:hover{
+  transform:translateY(-6px);
+}
+
+.product-card img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+}
+
+.product-content{
+  padding:25px;
+}
+
+.product-content h3{
+  color:#220338;
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.brand-name{
+  color:#555;
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+.enquiry-btn{
+  width:100%;
+  border:none;
+  background:#23033a;
+  color:white;
+  padding:15px;
+  border-radius:12px;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.enquiry-btn:hover{
+  background:#23043a;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .nav-container{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+  }
+
+  .company-name{
+    font-size:42px;
+  }
+
+  .hero-text{
+    font-size:18px;
+  }
+
+  .section-title{
+    font-size:35px;
+  }
+
+}
+
+</style>
+
+<script>
+
+function sendWhatsApp(productName){
+
+  let phoneNumber = "6369614582";
+
+  let message =
+  "Hello The Brave Enterprises, I am interested in: "
+  + productName;
+
+  window.open(
+    "https://wa.me/"
+    + phoneNumber
+    + "?text="
+    + encodeURIComponent(message),
+    "_blank"
+  );
+
+}
+
+function filterProducts(brand, button){
+
+  let products =
+  document.querySelectorAll('.product-item');
+
+  let buttons =
+  document.querySelectorAll('.brand-btn');
+
+  buttons.forEach(btn=>{
+    btn.classList.remove('active-brand');
+  });
+
+  button.classList.add('active-brand');
+
+  products.forEach(product=>{
+
+    if(
+      brand === 'all' ||
+      product.classList.contains(brand)
+    ){
+      product.style.display = 'block';
+    }
+    else{
+      product.style.display = 'none';
+    }
+
+  });
+
+}
+
+</script>
+          
+<!-- CAREERS PAGE -->
+<div id="page-careers" class="page">
+
+<section class="py-28 px-6 bg-purple-50">
+
+  <div class="max-w-6xl mx-auto">
+
+    <h2 class="text-4xl font-bold text-center text-purple-700 mb-14">
+      Careers
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="bg-white p-8 rounded-3xl shadow-xl">
+
+        <h3 class="text-2xl font-semibold text-purple-700 mb-4">
+          Sales Executive
+        </h3>
+
+        <p class="text-gray-600">
+          Looking for energetic candidates with plumbing sales experience.
+        </p>
+
+      </div>
+
+      <div class="bg-white p-8 rounded-3xl shadow-xl">
+
+        <h3 class="text-2xl font-semibold text-purple-700 mb-4">
+          Service Technician
+        </h3>
+
+        <p class="text-gray-600">
+          Installation and maintenance support for plumbing systems.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="page-contact" class="page">
+
+<!-- FIRST SECTION (Top): Full Screen Image Hero -->
+    <section class="hero-bg h-screen w-full flex flex-col justify-center items-center text-center px-6 relative">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white drop-shadow-md">
+            The Brave Enterprises
+        </h1>
+        <h2 class="text-2xl md:text-4xl font-semibold text-white mb-6">
+            Contact Us
+        </h2>
+        <p class="text-lg md:text-xl text-white leading-relaxed mb-4">
+            Pipes & Fittings | Water Motors
+        </p>
+
+        <button onclick="navigate('home')" class="bg-white text-purple-900 px-8 py-4 rounded-full font-semibold hover:bg-purple-100 transition shadow-lg">
+            Back To Home
+        </button>
+    </section>
+
+    <!-- SECOND SECTION (Bottom): White Page Content appears on Scroll -->
+    <section class="w-full bg-[#f4f4f0] py-24 px-8 md:px-16 flex justify-center items-center">
+        <div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- Left 50%: Text Content & Interactive Form -->
+            <div class="text-left flex flex-col justify-center">
+                <h2 class="text-4xl md:text-6xl font-bold text-purple-900 mb-2">Get In Touch</h2>
+                <h3 class="text-2xl font-semibold text-purple-700 mb-6">Trusted Plumbing Services</h3>
+                
+                <!-- Contact Form Integration -->
+                <form action="https://formsubmit.co/thebraveenterprises@gmail.com" method="POST"class="space-y-6 mb-8">
+                    <input
+                        type="text"
+                        placeholder="Your Name"
+                        required
+                        class="w-full border border-gray-300 rounded-xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
+                    >
+
+                    <input
+                        type="email"
+                        placeholder="Your Email"
+                        required
+                        class="w-full border border-gray-300 rounded-xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
+                    >
+
+                    <textarea
+                        rows="5"
+                        placeholder="Your Message"
+                        required
+                        class="w-full border border-gray-300 rounded-xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
+                    ></textarea>
+
+                    <button
+                        type="submit"
+                        class="bg-purple-900 hover:bg-purple-800 text-white px-10 py-4 rounded-full font-semibold transition shadow-md">
+                        Send Message
+                    </button>
+                </form>
+
+                <!-- Office Details Footer Panel -->
+                <div class="text-gray-700 leading-8 border-t border-gray-300 pt-6">
+                    <p class="font-bold text-purple-900 text-lg">The Brave Enterprises</p>
+                    <p>Chennai, Tamil Nadu</p>
+                    <p>Phone: +91 6369614582</p>
+                </div>
+                
+                <p class="text-base text-gray-500 mt-4">
+                    © 2026 The Brave Enterprises. All Rights Reserved.
+                </p>
+            </div>
+
+            <!-- Right 50%: Image Content (Matches Home Page Layout Exactly) -->
+            <div class="w-full flex justify-center items-center">
+                <!-- NOTE: Change path to your office image or store front image -->
+                <img src="https://raw.githubusercontent.com/shalu598784/image-/main/a.jpg.jpeg">
+            </div>
+
+        </div>
+    </section>
+
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-purple-900 text-white text-center py-6">
+
+  <p>
+    © 2026 The Brave Enterprises. All Rights Reserved.
+  </p>
+
+</footer>
+
+<!-- SCRIPT -->
+<script>
+
+function navigate(page){
+
+  document.querySelectorAll('.page').forEach(function(p){
+    p.classList.remove('active');
+  });
+
+  document.getElementById('page-' + page).classList.add('active');
+
+  window.scrollTo(0,0);
+}
+
+</script>
+
+<script>
+function navigate(page){
+  document.querySelectorAll('.page').forEach(p=>{
+    p.classList.remove('active');
+  });
+
+  document
+    .getElementById('page-' + page)
+    .classList.add('active');
+
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html
